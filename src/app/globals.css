@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ember-black: #000000;
+  --color-ember-dark: #121212;
+  --color-ember-charcoal: #121212;
+  /* Alias */
+  --color-ember-orange: #D90429;
+  /* Replaced with Dark Red (Crimson) */
+  --color-ember-red-dark: #8D021F;
+  /* Darker shade for gradients */
+  --color-ember-light: #E5E5E5;
+  --color-ember-white: #FFFFFF;
+
+  --font-heading: Impact, var(--font-anton), sans-serif;
+  --font-body: var(--font-roboto);
+}
+
+:root {
+  --background: #121212;
+  --foreground: #ffffff;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), sans-serif;
+  font-weight: 700;
+  /* Bold by default */
+}
+
+/* Custom Gradients */
+.bg-ember-gradient {
+  background: linear-gradient(135deg, #800000 0%, #FF0000 100%);
+}
+
+.text-ember-gradient {
+  background: linear-gradient(135deg, #800000 0%, #FF0000 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Hide Scrollbar Utility */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
