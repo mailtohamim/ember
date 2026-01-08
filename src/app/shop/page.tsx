@@ -21,7 +21,7 @@ export default function ShopPage() {
         <div className="min-h-screen bg-ember-black text-white">
             <Navbar />
 
-            <main className="container mx-auto px-4 py-8 md:py-16">
+            <main className="container mx-auto px-4 pt-32 pb-16 md:pb-24">
                 <div className="flex flex-col md:flex-row justify-between items-baseline mb-8 border-b border-white/10 pb-6">
                     <h1 className="font-heading text-4xl font-black uppercase italic">SHOP ALL</h1>
                     <p className="text-gray-400 text-sm mt-2 md:mt-0">Showing {filteredProducts.length} results</p>
@@ -40,8 +40,8 @@ export default function ShopPage() {
                                         key={cat}
                                         onClick={() => setActiveCategory(cat)}
                                         className={`text-left px-3 py-2 text-sm uppercase transition-colors rounded-sm ${activeCategory === cat
-                                                ? "bg-ember-orange text-black font-bold"
-                                                : "bg-white/5 text-gray-400 hover:bg-white/10 hover:text-white"
+                                            ? "bg-ember-orange text-black font-bold"
+                                            : "bg-white/5 text-gray-400 hover:bg-white/10 hover:text-white"
                                             }`}
                                     >
                                         {cat}

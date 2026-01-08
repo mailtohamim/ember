@@ -22,6 +22,7 @@ const buttonVariants = cva(
                     "bg-ember-light text-ember-dark hover:bg-white",
                 ghost: "hover:bg-white/10 text-white",
                 link: "text-primary underline-offset-4 hover:underline",
+                fire: "border-2 border-ember-orange text-ember-orange bg-transparent hover:bg-ember-orange hover:text-white transition-all duration-300",
             },
             size: {
                 default: "h-12 px-8 py-2",

@@ -17,6 +17,9 @@ export default function AboutPage() {
                     <p className="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
                         EMBER was born from a simple frustration: the supplement industry is full of noise. Weak formulas, hidden blends, and flashy marketing with zero substance. We built EMBER for the athletes who demand more.
                     </p>
+                    <p className="text-sm text-gray-500 mt-6 uppercase tracking-widest">
+                        EMBER is manufactured by UB Nutraceuticals Ltd.
+                    </p>
                 </section>
 
                 {/* Mission Statement */}

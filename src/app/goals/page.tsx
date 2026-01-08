@@ -39,7 +39,7 @@ export default function GoalsPage() {
         <div className="min-h-screen bg-ember-black text-white">
             <Navbar />
 
-            <main className="container mx-auto px-4 py-8 md:py-16">
+            <main className="container mx-auto px-4 pt-32 pb-16 md:pb-24">
                 <h1 className="font-heading text-4xl md:text-5xl font-black uppercase italic mb-4 text-center">CHOOSE YOUR MISSION</h1>
                 <p className="text-gray-400 text-center max-w-2xl mx-auto mb-16">
                     Every athlete has a different target. Select yours to find the perfect fuel.

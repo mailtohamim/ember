@@ -45,7 +45,7 @@ export function Hero() {
     const y = useTransform(scrollY, [0, 1000], [0, 400]) // Move background slower
 
     return (
-        <section className="relative h-[85vh] min-h-[600px] w-full overflow-hidden bg-black text-white">
+        <section className="relative h-screen min-h-[600px] w-full overflow-hidden bg-black text-white">
             <AnimatePresence mode="wait">
                 <motion.div
                     key={currentSlide}
@@ -68,15 +68,15 @@ export function Hero() {
                 </motion.div>
             </AnimatePresence>
 
-            <div className="container relative z-10 flex h-full flex-col justify-start pt-32 md:pt-48 px-4 md:px-6">
-                {/* Align to top (justify-start) + padding for "top-heavy" empty space usage */}
-                <div className="max-w-3xl space-y-6">
+            <div className="container relative z-10 flex h-full flex-col justify-center pt-20 px-4 md:px-6">
+                {/* Align to center (justify-center) for full screen impact */}
+                <div className="max-w-4xl space-y-8">
                     <motion.h1
                         key={`h1-${currentSlide}`}
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.3, duration: 0.8 }}
-                        className="font-heading text-6xl font-black uppercase tracking-tight sm:text-7xl md:text-8xl leading-[0.9]"
+                        className="font-heading text-6xl font-black uppercase tracking-tight sm:text-7xl md:text-9xl leading-[0.9]"
                     >
                         {HERO_SLIDES[currentSlide].headline}
                     </motion.h1>
@@ -86,7 +86,7 @@ export function Hero() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.5, duration: 0.8 }}
-                        className="text-lg text-gray-200 md:text-xl font-body max-w-xl"
+                        className="text-lg text-gray-200 md:text-2xl font-body max-w-2xl font-medium"
                     >
                         {HERO_SLIDES[currentSlide].subheadline}
                     </motion.p>
@@ -97,7 +97,7 @@ export function Hero() {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.7, duration: 0.8 }}
                     >
-                        <Button size="lg" className="h-16 px-12 text-lg w-full sm:w-auto">
+                        <Button variant="fire" className="h-12 px-8 text-base font-black tracking-widest w-full sm:w-auto">
                             FUEL YOUR FIRE
                         </Button>
                     </motion.div>

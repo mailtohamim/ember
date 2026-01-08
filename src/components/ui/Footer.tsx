@@ -59,7 +59,10 @@ export function Footer() {
                 </div>
 
                 <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
-                    <p>&copy; 2024 EMBER Nutrition. All rights reserved.</p>
+                    <div className="flex flex-col md:items-start items-center gap-1">
+                        <p>EMBER is manufactured by UB Nutraceuticals Ltd.</p>
+                        <p>&copy; 2024 EMBER Nutrition. All rights reserved.</p>
+                    </div>
                     <div className="flex gap-4 mt-4 md:mt-0">
                         <Link href="#">Privacy Policy</Link>
                         <Link href="#">Terms of Service</Link>
